@@ -4,7 +4,12 @@
 > □ 長押しで弓を引き絞り、離すと矢を放つ「溜め撃ち」と、L1 集中モード中の「照準撃ち」を実装しています。
 
 ![ゲーム画面](docs/images/playground.png)
-https://github.com/user-attachments/assets/6f966fd7-7328-42cc-bf9a-37a6441e8d0c
+
+
+
+https://github.com/user-attachments/assets/2db0c018-1589-46fe-84c5-87a37a566629
+
+
 
 
 | 項目 | 内容 |
